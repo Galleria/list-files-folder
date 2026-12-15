@@ -176,3 +176,4 @@ MIT License
 
 
 
+C:\Users\Supachai\.cargo\bin\cargo.exe run
